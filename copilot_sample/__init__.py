@@ -1,0 +1,1 @@
+"""Sanitized platform copilot sample."""
